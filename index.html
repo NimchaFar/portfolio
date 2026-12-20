@@ -107,8 +107,10 @@ h1 .dot{color:var(--brass)}
 .ch-intro p{font-size:17.5px;line-height:1.68;color:var(--ink2);max-width:34em}
 .band-dark .ch-intro p,.band-black .ch-intro p{color:#ddd8cb}
 .ch-intro p strong{font-weight:600;color:inherit}
-.ch-materials{font-family:var(--mono);font-size:12.5px;line-height:2;color:var(--muted);justify-self:end;text-align:right}
-.band-dark .ch-materials,.band-black .ch-materials{color:var(--paper2)}
+.ch-intro .ch-materials{font-family:var(--mono);font-size:13px;line-height:2.05;color:var(--muted);justify-self:end;text-align:right;max-width:36em}
+.band-dark .ch-intro .ch-materials,.band-black .ch-intro .ch-materials{color:var(--paper2)}
+.ch-materials b{color:var(--ink);font-weight:600}
+.band-dark .ch-materials b,.band-black .ch-materials b{color:var(--paper)}
 
 /* figure pieces */
 .piece{display:block;width:100%;background:none;border:0;padding:0;text-align:left;cursor:pointer;color:inherit}
@@ -419,7 +421,7 @@ dialog::backdrop{background:rgba(16,14,12,.76);backdrop-filter:blur(6px)}
   .manifesto{grid-template-columns:1fr;gap:40px}
   .manifesto .note{max-width:40em}
   .ch-intro{grid-template-columns:1fr;gap:28px}
-  .ch-materials{justify-self:start;text-align:left}
+  .ch-intro .ch-materials{justify-self:start;text-align:left}
   .io-facts{grid-template-columns:1fr 1fr}
   .io-facts div:nth-child(3){padding-left:0;border-left:0}
   .g-nodo{grid-column:1/9}.g-singles{grid-column:9/13;margin-top:100px}
@@ -707,7 +709,7 @@ body::before{content:"";position:fixed;inset:0;background:var(--bg);z-index:-1}
         <h2>The frame <span class="thin">comes out</span></h2>
         <div class="ch-intro">
           <p>Inside a concrete structure there is a hidden skeleton of steel. <strong>Inside Out</strong> turns that armature into a brass shade frame and puts it on show — rough outside, stepped and rhythmic inside, its form following Fibonacci's spiral.</p>
-          <p class="ch-materials">Reinforced concrete<br>Brass · copper<br>Damigiana glass</p>
+          <p class="ch-materials"><b>Inside Out</b> — reinforced concrete · brass<br><b>Tulipe I &amp; II</b> — concrete · copper<br><b>Sequence</b> — damigiana glass · concrete</p>
         </div>
       </div>
 
@@ -762,7 +764,7 @@ body::before{content:"";position:fixed;inset:0;background:var(--bg);z-index:-1}
         <h2>A bottle <span class="thin">becomes a table</span></h2>
         <div class="ch-intro">
           <p>Old damigiana wine containers, cut and topped with concrete patterned after Islamic geometry — the combined shapes called <strong>gereh</strong>, “nodes” in Farsi. Tradition in the pattern, modernity in the concrete. Even the offcuts are kept. And the <strong>Nuki</strong> coffee table — concrete and smashed copper, representing balance, inspired by yin-yang.</p>
-          <p class="ch-materials">Damigiana glass<br>GFRC concrete<br>Brass rod · smashed copper</p>
+          <p class="ch-materials"><b>Nodo · Side Table for Singles</b> — damigiana glass · GFRC concrete<br><b>The Other Half, bowls</b> — cut damigiana glass · concrete<br><b>The Other Half, vases</b> — cut damigiana glass · concrete · brass rod<br><b>Nuki</b> — concrete · smashed copper</p>
         </div>
       </div>
 
@@ -815,7 +817,7 @@ body::before{content:"";position:fixed;inset:0;background:var(--bg);z-index:-1}
         <h2>Rough outside. <span class="thin">Gold inside.</span></h2>
         <div class="ch-intro">
           <p>Concrete kept to a minimum thickness, lined with <strong>real 24-carat gold leaf</strong>; marble set into copper, brass and silver. The smallest objects in the studio carry the same argument as the lamps — a rough skin, a shining interior.</p>
-          <p class="ch-materials">GFRC concrete · 24-carat gold leaf<br>Marble · copper<br>Brass · sterling silver</p>
+          <p class="ch-materials"><b>Narciso Gold</b> — GFRC concrete · real 24-carat gold leaf<br><b>Narciso, brass handle</b> — GFRC concrete · brass rod<br><b>Marble rings</b> — marble · copper / brass / sterling silver</p>
         </div>
       </div>
 
@@ -870,7 +872,7 @@ body::before{content:"";position:fixed;inset:0;background:var(--bg);z-index:-1}
         <h2>Touch, <span class="thin">without sight</span></h2>
         <div class="ch-intro">
           <p>Not every work is an object. In performance, the material is <strong>trust</strong> — a stranger's hand through a wall, a walk taken hand in hand with someone you cannot see.</p>
-          <p class="ch-materials">Performance<br>Milan, 2017<br>Toronto, 2024</p>
+          <p class="ch-materials"><b>An Intentional Blind Date</b> — performance · Milan, 2017<br><b>Walking:Holding by Rosana Cade</b> — performance · Toronto, 2024</p>
         </div>
       </div>
     </div>
