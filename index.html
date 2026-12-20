@@ -505,6 +505,10 @@ dialog::backdrop{background:rgba(16,14,12,.76);backdrop-filter:blur(6px)}
   footer{margin-top:110px}
   footer .inner{padding-top:56px}
 }
+@media (min-width:681px) and (max-width:1080px){
+  .grid[data-count="3"] .work{grid-column:span 4}
+  .grid[data-count="5"] .work:nth-child(n+3){grid-column:span 4}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -1275,7 +1279,8 @@ function cropStyle(w){
 
 /* works grid + filters */
 var CATS = ["All","Lighting","Furniture","Objects","Jewellery","Performance"];
-var SPANS = [7,5,5,7,4,4,4,8,4,6,12,5,7,4,4,4,6];
+/* one span per work; each row sums to 12 so no card is left alone beside empty space */
+var SPANS = [7,5,5,7,4,4,4,8,4,6,6,5,7,4,4,4,6,6];
 var grid = document.getElementById("grid");
 var count = document.getElementById("count");
 var filtersEl = document.getElementById("filters");
@@ -1303,6 +1308,7 @@ CATS.forEach(function(c){
 function render(){
   grid.innerHTML = "";
   var shown = WORKS.filter(function(w){ return active === "All" || w.cat === active; });
+  grid.dataset.count = shown.length;
   count.textContent = shown.length + (shown.length === 1 ? " work" : " works") + (active === "All" ? "" : " · " + active);
   if (window.__renderIndex) window.__renderIndex(shown);
   shown.forEach(function(w, i){
@@ -1313,7 +1319,7 @@ function render(){
     var c = CROPS[w.title] || {};
     var article = document.createElement("article");
     article.className = "work s" + span + (c.cls ? " " + c.cls : "") +
-      (active === "All" && (i === 1 || i === 5 || i === 9 || i === 14) ? " offset" : "");
+      (active === "All" && (i === 1 || i === 5 || i === 10 || i === 14) ? " offset" : "");
     article.style.transitionDelay = REDUCED ? "0s" : Math.min(i * 0.05, 0.45) + "s";
     var btn = document.createElement("button");
     btn.type = "button";
